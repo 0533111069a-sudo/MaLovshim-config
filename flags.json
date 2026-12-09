@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-09T15:59:41.928Z",
+  "updated": "2026-12-09T16:22:03.598Z",
   "features": {
     "who": true,
     "funLogin": true,
@@ -10,7 +10,7 @@
     "showmode": true,
     "notes": true,
     "routine": true,
-    "hub": false,
+    "hub": true,
     "reminders": true,
     "snooze": true,
     "weekly": true,
