@@ -1,0 +1,41 @@
+{
+  "v": 1,
+  "updated": "2026-12-08T16:55:32Z",
+  "features": {
+    "who": true,
+    "funLogin": true,
+    "parentCodes": true,
+    "tomorrow": true,
+    "hours": true,
+    "showmode": true,
+    "notes": true,
+    "routine": true,
+    "hub": true,
+    "reminders": true,
+    "snooze": true,
+    "weekly": true,
+    "holidays": true,
+    "kitchen": true,
+    "share": true,
+    "familyCode": true,
+    "photo": true,
+    "tradition": true,
+    "animations": true,
+    "languages": true,
+    "lang_en": true,
+    "lang_ar": true,
+    "lang_fr": true,
+    "lang_ru": true,
+    "lang_uk": true
+  },
+  "banner": {
+    "on": false,
+    "text": "",
+    "link": "",
+    "linkText": ""
+  },
+  "stop": {
+    "on": false,
+    "text": ""
+  }
+}
