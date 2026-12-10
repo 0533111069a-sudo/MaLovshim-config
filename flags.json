@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-09T16:22:03.598Z",
+  "updated": "2026-12-10T21:41:50.449Z",
   "features": {
     "who": true,
     "funLogin": true,
@@ -28,7 +28,8 @@
     "lang_ru": true,
     "lang_uk": true,
     "week": true,
-    "widget": true
+    "widget": true,
+    "a11y": false
   },
   "banner": {
     "on": false,
